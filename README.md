@@ -1,5 +1,5 @@
 # EX.No.-2.2 CREATE A 3D SOLID MODEL FROM ISOMETRIC DRAWING
-## Date :
+## Date :06-12-2026
 
 ## AIM: 
 
@@ -11,100 +11,82 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 3. 16 GB of RAM (integrated graphics recommend 1 GB or more)
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
-## STEP-2:  Select the Sketch Plane
- Select the TOP (XY) Plane
 
-## STEP-3: Create a Sketch 
-1.  Select Sketch > Rectangle > Center Rectangle.
-2.  Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
-3.  Click once to begin placing the rectangle.
-4.  Type the Tab button and enter the values 56 mm and 18mm for the width and height respectively.
-5.  Select Sketch > Arc > Center point arc.
-6.  Click again to place the value (Both end of the sketch). You should see the cursor snap to this location
-7.  Type the Tab button and enter the values R 18mm
-8.  Select Sketch > circle > Center point circle.
-9.  Click again to place the value (Both side of the sketch). You should see the cursor snap to this location
-10. Type the Tab button and enter the values dia 16mm
-11. Click again to place the sketch.
-12. Click Finish Sketch after completing.
+## PROCEDURE:
 
-## STEP-4: Extrude Sketch in XY Plane
-1.	Select Extrude.
-2.	Select the sketch.
-3.	Click again to place the value.
-4.	Type in the value of 8mm. 
-5.	Press ENTER to accept the value.
+1. Create the Bottom Base Plate
+Start by building the horizontal foundation that sits at the bottom of the part.
 
-## STEP-5:  Start the sketch command
-   Select Sketch > Create Sketch.
+Select the Top Plane: Open a new sketch on the horizontal reference plane.
 
-## STEP-6: Select the Sketch Plane
-	Select the TOP SURFACE of the 3D block 
-  
-## STEP-7: Create a RECTANGLE 
-1.	Select Sketch > RECTANGLE  > CENTER RECTANGLE.
-2.	Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
-3.	Click once to begin placing the RECTANGLE.
-4.	Type the Tab button and enter the values 40mm and 10mm for the width and height respectively
-5.	Click again to place the RECTANGLE.
-6.	Click Finish Sketch after completing.
+Sketch two circles on either end with a radius of 18 mm (diameter 36 mm). Space their centers 56 mm apart along a horizontal centerline.
 
-## STEP-8:  Extrude RECTANGLE 
-1.	Select Extrude.
-2.	Select the Rectangle sketch.
-3.	Click again to place the value.
-4.	Type in the value of 32mm. 
-5.	Press ENTER to accept the value.
+<img width="547" height="495" alt="Screenshot 2026-11-30 183521" src="https://github.com/user-attachments/assets/a27527a6-3674-44e0-ac7b-ba005f1a4396" />
 
-## STEP-9: Create a TRIANGLE 
-1.	Select Sketch > TRIANGLE > CENTER TRIANGLE .
-2.	Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
-3.	Click once to begin placing the TRIANGLE.
-4.	Type the Tab button and enter the values 32mm and 12mm for the width and height respectively
-5.	Click again to place the TRIANGLE.
-6.	Click Finish Sketch after completing.
+Draw two straight horizontal lines tangent to the top and bottom edges of both circles to form a closed shape.
 
-## STEP-10:  Extrude TRIANGLE
-1.	Select Extrude.
-2.	Select the TRIANGLE sketch.
-3.	Click again to place the value.
-4.	Type in the value of 6mm in both direction option. 
-5.	Press ENTER to accept the value.
+Inside each of the two end circles, draw a concentric hole with a diameter of 16 mm.
 
-## STEP-11: Create a PENTAGON 
-1.	Select Sketch > polygon > circumscribed polygon.
-2.	Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
-3.	Click once to begin placing the polygon.
-4.	Type the Tab button and enter the values 40mm and 30mm, for the width and height respectively and Choose 3 Side
-5.	Click again to place the polygon.
-6.	Click Finish Sketch after completing.
+Trim away the inner arcs of the outer circles so you have one clean outer boundary and two inner holes. Extrude this profile upward by a thickness of 8 mm.
 
-## STEP-12: Extrude PENTAGON
-1.	Select Extrude.
-2.	Select the PENTAGON sketch.
-3.	Click again to place the value.
-4.	Type in the value of 10mm. 
-5.	Press ENTER to accept the value.
+2. Build the Vertical Upright Wall
 
-## STEP-13: Create a CIRCLE 
-1.	Select Sketch > CIRCLE > CENTER CIRCLE.
-2.	Now hover over the origin (Pentagan end side) of the sketch. You should see the cursor snap to this location.
-3.	Click once to begin placing the CIRCLE.
-4.	Type the Tab button and enter the value DIA 30mm and 20mm, inner and outer diameter respectively .
-5.	Click again to place the circle.
-6.	Click Finish Sketch after completing.
+Start a new sketch directly on the flat upper surface of the 8 mm base plate.
 
-## STEP-14:  Extrude CIRCLE 
-1.	Select Extrude.
-2.	Select the pentogan sketch.
-3.	Click again to place the value.
-4.	Type in the value of 10mm on both side. 
-5.	Press ENTER to accept the value.
+Sketch a rectangle centered between the two mounting holes. Make its length 40 mm and its thickness 10 mm. Ensure it aligns cleanly with the back edge of the base plate.
+
+<img width="512" height="615" alt="Screenshot 2026-12-06 140809" src="https://github.com/user-attachments/assets/60f8623d-d267-4cd8-bb62-a852f9e12e4f" />
+
+Extrude this rectangular profile upward by 32 mm (measuring from the top surface of the base plate).
+
+3. Add the Upper Horizontal Arm and Cylindrical Boss
+Now, extend the top arm outward from the vertical wall and form the hollow cylinder at its end.
+
+Open a new sketch on the very top flat surface of the 32 mm tall vertical wall.
+
+Draw a rectangle extending horizontally away from the front face of the vertical wall. The distance from the back of the vertical wall to the center of the cylinder at the end of this arm is 32 mm, and the arm's width matches the 40 mm width.The rectangular neck extends out with a thickness of 10 mm vertically.
+
+Select the Front/Side Vertical Plane or the Top Face of the vertical wall. On the top face of the vertical wall, sketch the circular boss at a distance of 32 mm from the back edge, centered along the 40 mm width.
+
+Draw the outer circle of the cylinder with a diameter of 30 mm and the inner through-hole with a diameter of 20 mm.
+
+Connect this outer 30 mm circle back to the 40 mm wide vertical wall using straight tangent lines.The 10 mm thick vertical web extends forward by 32 mm from the vertical wall, and the 30 mm diameter cylinder sits right on top of that 10 mm thick horizontal plate.
+
+5.Extrude the Top Plate and Boss:
+
+First, sketch the 10 mm thick horizontal plate profile on the side or top and extrude it so it extends 32 mm out from the vertical wall, blending into the 30 mm outer circle at the end.
+
+Next, sketch the 30 mm outer diameter circle at that same center point (32 mm from the wall) and extrude it upward by 10 mm above the top surface of the arm (giving the cylinder a total height of 20 mm from its bottom flat face to its top).
+
+Finally, select the top flat ring of the cylinder, sketch a concentric circle of 20 mm diameter, and make a Cut-Extrude all the way through the cylinder and the plate beneath it.
+
+6. Create the Triangular Support Rib
+Finish the part by adding the angled reinforcement rib that connects the vertical wall to the bottom base plate.
+
+Open a sketch on the mid-plane that slices right through the middle of the vertical wall and the base plate.
+
+Using the line tool, sketch a right-angled triangle in the corner between the front face of the vertical wall and the top face of the base plate:
+
+Start at the top front edge of the vertical wall.
+
+Draw a vertical line straight down to the top surface of the base plate (32 mm).
+
+Draw a horizontal line forward along the top of the base plate, stopping 10 mm before the front edge of the base plate.
+
+Connect those two endpoints with a diagonal line to close the triangle.
+
+Extrude this triangular sketch symmetrically (mid-plane) to a total thickness of 12 mm.
+
+<img width="836" height="667" alt="Screenshot 2026-12-06 143957" src="https://github.com/user-attachments/assets/e3830898-bbb8-44ec-8049-adce13604c45" />
+
 
 ## INPUT:
-![image](https://user-images.githubusercontent.com/113594316/198523331-05ace360-502b-4569-b9b4-31c60e3cd554.png)
+<img width="1011" height="718" alt="Screenshot 2026-12-06 142527" src="https://github.com/user-attachments/assets/09060313-ccaa-418d-966c-8855ce362621" />
+
 
 Output:
+<img width="958" height="900" alt="Screenshot 2026-12-06 144145" src="https://github.com/user-attachments/assets/736d861b-18a9-462d-b0d1-6439d6f739d2" />
+
 
 ## RESULT: 
 Thus, the 3D model is created from given isometric drawing.
